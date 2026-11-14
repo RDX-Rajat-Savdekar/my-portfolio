@@ -643,7 +643,7 @@ export const communityEvents = [
 
 export const experience = [
   {
-    role: 'Software Engineer (Contract)',
+    role: 'AI Systems Engineer (Contract)',
     org: 'Swivel',
     location: 'Cincinnati, Ohio',
     period: 'Nov 2026 – Present',
