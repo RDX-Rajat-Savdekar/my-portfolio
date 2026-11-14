@@ -108,13 +108,23 @@
 \mysection{EXPERIENCE}
 
 \workentry
+  {Software Engineer (Contract)}
+  {Nov 2026 -- Present}
+  {Swivel}
+  {Cincinnati, OH}
+{
+  \item Built event-driven PostgreSQL pipelines that dedupe Meta Lead Ads, form fills, and web visits into one contact ledger.
+  \item Engineered an ICP service that scores and tiers leads with Claude and live web search, replacing manual qualification.
+  \item Routed qualified leads to HubSpot, Brevo, Salesfinity, and FirstTouch with suppression and heat-decay rules.
+}
+
+\workentry
   {Software Engineer, VR Simulation Platform}
-  {Aug 2026 -- Present}
+  {Aug 2026 -- Nov 2026}
   {Easley-Dunn Productions, Inc. -- Mediverse (volunteer)}
   {Torrance, CA}
 {
   \item Cut replay narration turnaround from 22 minutes to 4 by keeping a 4-bit quantized 7B model resident instead of cold-loading per request, adding batched synthesis and content-hash caching; GPU cost per replay fell by more than half.
-  \item Built a review gate that checks each generated sentence of a narration against the underlying event log, holding anything unsupported for a human before it reaches an operative note.
   \item Raised replay upload success from 82\% to 99.6\% over 150+ sessions by replacing 100\,MB in-memory SQLite blobs with streamed object storage and PostgreSQL metadata.
 }
 
@@ -124,7 +134,7 @@
   {USC Summer Programs}
   {Los Angeles, CA}
 {
-  \item Ran the engineering track for roughly 150 students across three cohorts, teaching Python, Git, and REST APIs and taking 20+ teams from spec to a working hardware-integrated demo.
+  \item Taught Python, Git, and REST APIs to 150 students and took 20+ teams from spec to a hardware demo.
 }
 
 \workentry
@@ -136,15 +146,6 @@
   \item Killed the 10--15 minute MyISAM table-lock freezes that stalled every peak harvest by moving intake onto an isolated write path, roughly doubling sustained write throughput in a season where volume grew from \$100K to \$200K.
   \item Decomposed a legacy PHP monolith into Python Flask services on PostgreSQL, with cron-based state sync through the cutover, cutting typical query latency by about 40\% across 1,000+ daily truck transactions.
   \item Shipped the procurement platform that moved 150+ daily clerks across 5 warehouses off paper logbooks.
-}
-
-\workentry
-  {Software Engineer Intern}
-  {Jan 2023 -- Apr 2023}
-  {Softaid Computers}
-  {Jalgaon, India}
-{
-  \item Compared fine-tuning a domain model against embedding search over chunked documents and recommended retrieval: it answered support queries from the source documents rather than model recall, at about a third the compute per query.
 }
 
 \mysection{SELECTED PROJECTS}

@@ -82,7 +82,7 @@ export const projects = [
     details:
       'Unity 2021.3 / OpenXR / XR Interaction Toolkit. Isolated a ~22-bone foot lab from a 256-collider play scene; local-space vertex tests, lazy mesh clones, MeshCollider recooks throttled to 0.15 s; Play Mode CSV p95 harness. Editor measurements only — not Quest Hz claims.',
     tags: ['Unity', 'C#', 'OpenXR', 'Meta Quest', 'XR'],
-    badge: 'Easley-Dunn · Current',
+    badge: 'Easley-Dunn · Aug–Nov 2026',
     projectPath: '/projects/mediverse',
     github: null,
     githubSecondary: null,
@@ -519,7 +519,7 @@ const projectProof = {
     'Public repo: contract, decisions, runner next',
   ],
   mediverse: [
-    'Current role at Easley-Dunn Productions (Scott Easley)',
+    'Software Developer at Easley-Dunn Productions, Aug–Nov 2026',
     'Drill runtime on a Quest surgical trainer: editor p95 harness, not headset Hz',
     '~256 idle skeleton colliders, not the foot vertex loop, explained the Jungle gap',
   ],
@@ -643,10 +643,22 @@ export const communityEvents = [
 
 export const experience = [
   {
+    role: 'Software Engineer (Contract)',
+    org: 'Swivel',
+    location: 'Cincinnati, Ohio',
+    period: 'Nov 2026 – Present',
+    bullets: [
+      'Architected scalable event-driven lead processing pipelines in PostgreSQL to ingest, deduplicate, and record real-time raw signals from Meta Lead Ads, form fills, and web visits into unified company and contact ledgers.',
+      'Engineered automated ICP evaluation microservices integrating Claude AI and live web-search APIs to autonomously score, tier, and validate prospective leads, eliminating manual qualification bottlenecks.',
+      'Built multi-channel distribution state engines across HubSpot, Brevo, Salesfinity, and FirstTouch, enforcing strict sendability checks, suppression rules, and heat-decay logic to route qualified prospects seamlessly.',
+      'Optimized RevOS core database performance by tuning PostgreSQL schemas, indexing relational query paths across client tenant configurations, and maintaining high-throughput pipeline reliability.',
+    ],
+  },
+  {
     role: 'Software Developer',
     org: 'Easley-Dunn Productions, Inc. – Mediverse',
     location: 'Torrance, CA',
-    period: 'Aug 2026 – Present',
+    period: 'Aug 2026 – Nov 2026',
     bullets: [
       'Cut replay pipeline latency from 22 minutes to 15 seconds by engineering an asynchronous FastAPI job runner and Django REST endpoints with React state hooks that memoize event state and stream telemetry data.',
       'Reduced frame-time spikes by 30% through low-level C# and memory optimizations across surgical simulation subsystems, eliminating garbage collection stalls via object pooling.',
@@ -659,7 +671,7 @@ export const experience = [
     location: 'Los Angeles, CA',
     period: 'May 2025 – Jul 2025',
     bullets: [
-      'Mentored 150 students in Python, Github, Debugging, Postman and REST APIs, running daily code reviews to guide 20 teams from spec to hardware-integrated demos.',
+      'Taught Python, Git, and REST APIs to 150 students and took 20 teams from spec to hardware-integrated demos.',
     ],
   },
   {
@@ -683,15 +695,6 @@ export const experience = [
       'Architected idempotent transactional REST APIs in Python Flask with SQLAlchemy ORM to ingest real-time weighbridge scale metrics and calculate multi-tier farmer disbursement payouts under ACID guarantees.',
       'Built distributed batch reconciliation workers with Celery, Redis, and cron to parse multi-bank statement streams, executing double-entry ledger settlement against internal journal entries to eliminate reconciliation drift.',
       'Reduced slow-query latency spikes by 35% across high-volume harvest ledgers by designing B-tree composite indices, rewriting nested subqueries into indexed JOINs, and tuning PostgreSQL query execution plans.',
-    ],
-  },
-  {
-    role: 'Software Engineering Intern',
-    org: 'Softaid Computers',
-    location: 'Jalgaon, India',
-    period: 'Jul 2021 – Dec 2021',
-    bullets: [
-      'Automated shift scheduling and multi-branch ledger aggregation by developing RESTful services in JavaScript and MySQL for the E-Attendance and E-Vikas modules, cutting administrative reporting lag by 65%.',
     ],
   },
 ];
