@@ -21,6 +21,31 @@ export const site = {
 
 export const projects = [
   {
+    slug: 'agent-eval-harness',
+    name: 'Agent Eval Harness',
+    featured: true,
+    filter: 'tools',
+    media: {
+      preview: '/projects/agent-eval-harness/poster.jpg',
+      hover: '/projects/agent-eval-harness/ui-tour.mp4',
+      poster: '/projects/agent-eval-harness/poster.jpg',
+    },
+    tagline: 'Benchmark for tool calling: one model for every step vs a router of models',
+    description:
+      'Sandboxed benchmark for LLM tool calling and multi-agent orchestration. Each task runs in an in-memory SQLite world with injected faults (429s, 422s) and is graded on the final world state, not on matching a tool-call script. A system track routes each step to a fast or strong model.',
+    details:
+      '8 tasks, 6 stress archetypes, 138 tools (58 decoys), 50 end-state checks, 120 graded trials, 31 tests. Router that always picks strong passes everything; always-fast passes nothing; escalate-on-error reaches 38% and misses silent mistakes like bad arithmetic. Results use scripted reference agents to validate the harness; real-model runs are next. Next.js replay dashboard, routing lane and leaderboard race.',
+    tags: ['Python', 'FastAPI', 'SQLite', 'Next.js', 'Remotion'],
+    badge: 'In progress',
+    projectPath: '/projects/agent-eval-harness',
+    github: 'https://github.com/imrkale1/agent-eval-harness',
+    githubSecondary: null,
+    youtube: 'https://youtu.be/3xUHOpIfq44',
+    live: null,
+    presentation: null,
+    paper: null,
+  },
+  {
     slug: 'headcount-vouch',
     name: 'Headcount & Vouch',
     featured: true,
